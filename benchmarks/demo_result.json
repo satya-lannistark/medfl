@@ -1,0 +1,118 @@
+{
+  "synthetic": true,
+  "rounds": [
+    {
+      "round": 1,
+      "global_accuracy": 0.94,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 2,
+      "global_accuracy": 0.94,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 3,
+      "global_accuracy": 0.9466666666666667,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 4,
+      "global_accuracy": 0.9533333333333334,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 5,
+      "global_accuracy": 0.96,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 6,
+      "global_accuracy": 0.96,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 7,
+      "global_accuracy": 0.9533333333333334,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 8,
+      "global_accuracy": 0.9533333333333334,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 9,
+      "global_accuracy": 0.9533333333333334,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 10,
+      "global_accuracy": 0.9533333333333334,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 11,
+      "global_accuracy": 0.9533333333333334,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 12,
+      "global_accuracy": 0.9533333333333334,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 13,
+      "global_accuracy": 0.9533333333333334,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 14,
+      "global_accuracy": 0.96,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 15,
+      "global_accuracy": 0.96,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 16,
+      "global_accuracy": 0.96,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 17,
+      "global_accuracy": 0.96,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 18,
+      "global_accuracy": 0.96,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 19,
+      "global_accuracy": 0.96,
+      "scalar_parameters_aggregated": 9
+    },
+    {
+      "round": 20,
+      "global_accuracy": 0.96,
+      "scalar_parameters_aggregated": 9
+    }
+  ],
+  "federated_accuracy": 0.96,
+  "centralized_accuracy": 0.96,
+  "client_accuracies": [
+    0.9125,
+    0.9166666666666666,
+    0.95
+  ],
+  "model_weights": [
+    0.0864815221318614,
+    1.7517422715167499,
+    -0.9776502090296012
+  ],
+  "qualification": "Single-process FedAvg simulation; no formal privacy guarantees"
+}
